@@ -13,6 +13,8 @@
   <a href="LICENSE-MIT"><img src="https://img.shields.io/badge/Docs%20%26%20FW_License-MIT-green.svg" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/PCB-4--Layer%20100x100mm%20ENIG-0b5394.svg" alt="4-Layer 100x100mm ENIG" />
   <img src="https://img.shields.io/badge/Status-Rev%201.0%20Audit%20Complete-orange.svg" alt="Status: Rev 1.0 Audit Complete" />
+  <a href="https://github.com/sponsors/alex-military"><img src="https://img.shields.io/badge/Sponsor-GitHub-EA4AAA?logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
+  <a href="https://ko-fi.com/Z8L52A8URQ"><img src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=ko-fi&logoColor=white" alt="Support on Ko-fi" /></a>
 </p>
 
 ---
@@ -127,6 +129,22 @@ No hardware jumpers or switches are needed to select a node's role — `I2S_DOUT
 - [ ] ESP-IDF firmware: `LAN9354` driver, EMAC PTP hardware timestamping, I2S PLL tracking, DSP PEQ/delay profiles
 - [ ] Multi-node daisy-chain latency, jitter & acoustic validation
 - [ ] Publish validated Rev 1.0 production release (verified Gerbers, BOM & CPL) and firmware/DSP documentation
+
+---
+
+## Support the Project
+
+If you find **SpatialLink PoE** interesting and want to support hardware prototyping, bench testing, and ongoing open-hardware development:
+
+<p>
+  <a href="https://github.com/sponsors/alex-military" target="_blank">
+    <img src="https://img.shields.io/badge/Sponsor-GitHub-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=EA4AAA" alt="Sponsor on GitHub" height="36" />
+  </a>
+  &nbsp;
+  <a href="https://ko-fi.com/Z8L52A8URQ" target="_blank">
+    <img src="https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" height="36" />
+  </a>
+</p>
 
 ---
 
