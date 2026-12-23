@@ -1,0 +1,22 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python cache & temporary scripts
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+
+# EasyEDA local backups & scratch exports
+*.epro.bak
+*.epro2.bak
+*_backup.*
+scratch/
